@@ -1,0 +1,20 @@
+{
+  "name": "pyevmasm",
+  "package": "pyevmasm",
+  "version": "1.0.0",
+  "title": "مكتبة pyevmasm — مكتبة pyevmasm للغة APL للغة APL",
+  "description": "مكتبة pyevmasm للغة APL. كلمات عربية للغة APL تلف حزمة pyevmasm.",
+  "entry": "pyevmasm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyevmasm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyevmasm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyevmasm"
+}
