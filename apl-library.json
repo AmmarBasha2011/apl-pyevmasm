@@ -3,7 +3,7 @@
  "package": "pyevmasm",
  "version": "1.0.0",
  "title": "مكتبة pyevmasm للغة APL",
- "description": "مكتبة pyevmasm للغة APL. كلمات عربية للغة APL تلف حزمة pyevmasm.",
+ "description": "تجميع شيفرة الآلة الافتراضية لإيثريوم وفكّها بأسماء عربية: الأوامر والعناوين.",
  "entry": "pyevmasm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
